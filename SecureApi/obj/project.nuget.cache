@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "loh0lU+ilIs=",
+  "success": true,
+  "projectFilePath": "/Users/rameinstein/Downloads/DotNet/secure-api/SecureApi/SecureApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/rameinstein/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/Users/rameinstein/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
